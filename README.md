@@ -35,8 +35,8 @@ This project implements a **YOLOv8-based detection system** for identifying and 
 
 ```bash
 # Clone the repository
-git clone https://github.com/aromal-rm/cdit_git.git
-cd cdit_git
+git clone https://github.com/krishnanandps10/medical-certificate-verification-system.git
+cd medical-certificate-verification-system
 
 # Install required packages
 pip install -r requirements.txt
