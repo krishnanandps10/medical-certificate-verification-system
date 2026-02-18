@@ -1,3 +1,9 @@
+# Medical Certificate Verification System
+
+This project was developed as part of my internship at CDIT, Trivandrum.  
+It focuses on automated medical certificate verification using YOLOv8 and OCR.
+
+---
 # 🔍 Seal & Signature Detection System
 
 <div align="center">
